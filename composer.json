@@ -1,6 +1,6 @@
 {
   "name": "jspeedz/php-multiprocessor",
-  "description": "Forking jobs in PHP to speed up processes",
+  "description": "Run PHP tasks in parallel using forked processes: API calls, hashing, image processing, multi-tenant workers, or whatever you need. Built on PCNTL and POSIX.",
   "keywords": [
     "forking",
     "multiprocess"
